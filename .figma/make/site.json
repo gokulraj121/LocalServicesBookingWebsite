@@ -1,0 +1,10 @@
+{
+  "description": "Find and hire nearby mechanics, plumbers, and other local service professionals with an easy-to-use search and clear list or card views.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
